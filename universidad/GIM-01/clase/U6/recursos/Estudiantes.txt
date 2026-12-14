@@ -1,0 +1,10 @@
+Juan Perez Lopez
+2.1 3.0 4.7 5.3 8.2 1.1 2.9
+Manuel Gomez Mata
+8.2 8.3 7.7 5.3 8.2 5.1 7.9
+Eva Coll Pons
+2.1 3.0 4.7 5.3 8.2 1.1 2.9
+Jose Pons Bosch
+8.2 8.3 7.7 3.3 8.2 5.1 7.9
+Pedro Rodriguez Collados
+9.5 9.3 7.9 8.8 8.9 8.5 9.7

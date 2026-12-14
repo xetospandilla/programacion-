@@ -1,0 +1,2 @@
+Realizad una función, FncApariciones, que devuelva el número de ocurrencias de una palabra en un fichero. La palabra a buscar se lee desde el teclado y también el nombre del fichero. Empleando esta función realizar un programa que le pida al usuario una palabra y un nombre de fichero y escriba por pantalla el número de ocurrencias de la palabra en el fichero.
+
